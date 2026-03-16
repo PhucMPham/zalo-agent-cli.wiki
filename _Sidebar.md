@@ -1,5 +1,6 @@
 **Getting Started**
 - [[Home]]
+- [[Tiếng Việt]]
 - [[VPS Setup]]
 - [[Security]]
 
