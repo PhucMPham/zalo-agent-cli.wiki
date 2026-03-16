@@ -48,33 +48,33 @@ zalo-agent msg send <THREAD_ID> "Xin chào nhóm!" -t 1
 
 | Nhóm lệnh | Mô tả | Docs |
 |------------|--------|------|
-| `msg` | Gửi tin nhắn, hình, file, voice, video, sticker, link, thẻ ngân hàng, QR | [Messages](Messages) |
-| `friend` | Danh sách, tìm, thêm, xóa, chặn, biệt danh, gợi ý | [Friends](Friends) |
-| `group` | Tạo, đổi tên, thành viên, cài đặt, link, ghi chú, lời mời | [Groups](Groups) |
-| `conv` | Tắt thông báo, ghim, lưu trữ, ẩn hội thoại, tự xóa | [Conversations](Conversations) |
-| `profile` | Xem/cập nhật hồ sơ, ảnh đại diện, quyền riêng tư | [Profile](Profile) |
-| `poll` | Tạo, bỏ phiếu, đóng khảo sát | [Polls](Polls) |
-| `reminder` | Tạo, sửa, xóa nhắc nhở | [Reminders](Reminders) |
-| `auto-reply` | Quản lý trả lời tự động | [Auto-Reply](Auto-Reply) |
-| `quick-msg` | Tin nhắn nhanh đã lưu | [Quick Messages](Quick-Messages) |
-| `label` | Nhãn hội thoại | [Labels](Labels) |
-| `catalog` | Cửa hàng Zalo Shop & sản phẩm | [Catalog](Catalog) |
-| `listen` | Lắng nghe tin nhắn real-time, webhook, lưu JSONL | [Listener](Listener) |
-| `account` | Đa tài khoản & proxy | [Accounts](Accounts) |
+| `msg` | Gửi tin nhắn, hình, file, voice, video, sticker, link, thẻ chuyển khoản, QR | [Tin nhắn](Tin-Nhắn) |
+| `friend` | Danh sách, tìm, thêm, xóa, chặn, biệt danh, gợi ý | [Bạn bè](Bạn-Bè) |
+| `group` | Tạo, đổi tên, thành viên, cài đặt, link, ghi chú, lời mời | [Nhóm](Nhóm) |
+| `conv` | Tắt thông báo, ghim, lưu trữ, ẩn hội thoại, tự xóa | [Hội thoại](Hội-Thoại) |
+| `profile` | Xem/cập nhật hồ sơ, ảnh đại diện, quyền riêng tư | [Hồ sơ](Hồ-Sơ) |
+| `poll` | Tạo, bỏ phiếu, đóng khảo sát | [Khảo sát](Khảo-Sát) |
+| `reminder` | Tạo, sửa, xóa nhắc nhở | [Nhắc nhở](Nhắc-Nhở) |
+| `auto-reply` | Quản lý trả lời tự động | [Trả lời tự động](Trả-Lời-Tự-Động) |
+| `quick-msg` | Tin nhắn nhanh đã lưu | [Tin nhắn nhanh](Tin-Nhắn-Nhanh) |
+| `label` | Nhãn hội thoại | [Nhãn](Nhãn) |
+| `catalog` | Danh mục sản phẩm zBusiness Pro | [zBusiness](zBusiness) |
+| `listen` | Lắng nghe tin nhắn real-time, webhook, lưu JSONL | [Lắng nghe](Lắng-Nghe) |
+| `account` | Đa tài khoản & proxy | [Tài khoản](Tài-Khoản) |
 
 ## Hướng dẫn
 
-- [Đa tài khoản & Proxy](Multi-Account-&-Proxy)
-- [Cài đặt trên VPS](VPS-Setup)
-- [Thẻ ngân hàng & QR chuyển khoản](Bank-Card-&-QR-Payments)
-- [Bảo mật](Security)
+- [Đa tài khoản & Proxy](Đa-Tài-Khoản-&-Proxy)
+- [Cài đặt trên VPS](Cài-Đặt-VPS)
+- [Thẻ chuyển khoản & QR](Thẻ-Chuyển-Khoản-&-QR)
+- [Bảo mật](Bảo-Mật)
 
 ## Tính năng
 
 - Đăng nhập QR qua HTTP server tự động (browser + terminal)
 - Đa tài khoản với proxy riêng biệt (1:1)
 - 90+ lệnh phủ hết tính năng Zalo
-- Thẻ ngân hàng (55+ ngân hàng VN) & QR VietQR
+- Thẻ chuyển khoản (55+ ngân hàng VN) & QR VietQR
 - Lắng nghe real-time với webhook & lưu JSONL local
 - Output `--json` cho mọi lệnh — scripting & AI agents
 - Credentials mã hóa tại chỗ (quyền 0600)
