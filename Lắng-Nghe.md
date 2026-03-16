@@ -19,9 +19,9 @@ zalo-agent --json listen --save ./zalo-logs -w https://webhook.url
 zalo-agent listen --auto-accept
 ```
 
-## Cờ
+## Flag
 
-| Cờ | Mô tả |
+| Flag | Mô tả |
 |----|-------|
 | `-e <events>` | Loại sự kiện: message, friend, group, reaction |
 | `-f <filter>` | Lọc: user (cá nhân), group (nhóm), all (tất cả) |

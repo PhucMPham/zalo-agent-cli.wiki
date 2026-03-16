@@ -10,9 +10,9 @@
 | `poll lock <pollId>` | Đóng khảo sát |
 | `poll share <pollId>` | Chia sẻ khảo sát |
 
-## Cờ Tạo Khảo Sát
+## Flag tạo khảo sát
 
-| Cờ | Mô tả |
+| Flag | Mô tả |
 |----|-------|
 | `--multi` | Cho phép chọn nhiều đáp án |
 | `--add-options` | Thành viên có thể thêm lựa chọn |

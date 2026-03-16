@@ -36,7 +36,7 @@
 | `group join <link>` | Tham gia qua link |
 | `group disperse <groupId>` | Giải tán nhóm (không thể hoàn tác!) |
 
-## Cờ Cài Đặt
+## Flag cài đặt
 
 `--block-name`, `--sign-admin`, `--msg-history`, `--join-appr`, `--lock-post`, `--lock-poll`, `--lock-msg`, `--lock-view-member`
 

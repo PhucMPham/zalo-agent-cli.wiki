@@ -39,9 +39,9 @@ zalo-agent msg send <THREAD_ID> "Xin chào!"  # 4. Gửi tin nhắn
 - [Thẻ chuyển khoản & QR](Thẻ-Chuyển-Khoản-&-QR)
 - [Bảo mật](Bảo-Mật)
 
-## Cờ Toàn Cục
+## Flag toàn cục
 
-| Cờ | Mô tả |
+| Flag | Mô tả |
 |----|-------|
 | `--json` | Xuất kết quả dạng JSON (máy đọc được) |
 | `-V, --version` | Hiển thị phiên bản |
