@@ -18,6 +18,9 @@
 - [[Lắng nghe|Lắng-Nghe]]
 - [[Tài khoản|Tài-Khoản]]
 
+**Official Account (OA)**
+- [[Official Account (VN)|Official-Account-(VN)]]
+
 **Hướng dẫn**
 - [[Đa tài khoản & Proxy|Đa-Tài-Khoản-&-Proxy]]
 - [[Thẻ chuyển khoản & QR|Thẻ-Chuyển-Khoản-&-QR]]
@@ -37,3 +40,4 @@
 - [[Multi-Account & Proxy]]
 - [[VPS Setup]] · [[Security]]
 - [[Bank Card & QR Payments]]
+- [[Official Account]]
