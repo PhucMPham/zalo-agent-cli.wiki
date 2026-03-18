@@ -21,6 +21,9 @@
 **Official Account (OA)**
 - [[Official Account (VN)|Official-Account-(VN)]]
 
+**MCP Server (AI Agent)**
+- [[MCP Server (VN)|MCP-Server-(VN)]]
+
 **Hướng dẫn**
 - [[Đa tài khoản & Proxy|Đa-Tài-Khoản-&-Proxy]]
 - [[Thẻ chuyển khoản & QR|Thẻ-Chuyển-Khoản-&-QR]]
@@ -41,3 +44,4 @@
 - [[VPS Setup]] · [[Security]]
 - [[Bank Card & QR Payments]]
 - [[Official Account]]
+- [[MCP Server]]
